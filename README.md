@@ -8,7 +8,7 @@ The normal VacuumTube brings its own browser, Electron. These two apps use the W
 | Your Mac | Download | How it works |
 | --- | --- | --- |
 | OS X 10.9 to 10.11, where Electron no longer runs | [for old Macs](https://github.com/SlightlySuperior94/VacuumTube/releases/tag/webkit-2.1.3-1) | [webkit](webkit/README.md) |
-| macOS 26 Tahoe or 15 Sequoia | [for current Macs](https://github.com/SlightlySuperior94/VacuumTube/releases/tag/webkit-macos-2.1.3-1) | [webkit/macos](webkit/macos/README.md) |
+| macOS 26 Tahoe or 15 Sequoia | [for current Macs](https://github.com/SlightlySuperior94/VacuumTube/releases) | [webkit/macos](webkit/macos/README.md) |
 
 ![VacuumTube on WebKit, macOS 26](webkit/macos/screenshot.png)
 
