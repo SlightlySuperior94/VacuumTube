@@ -1,13 +1,20 @@
 > [!NOTE]
-> This is a fork. The original is [shy1132/VacuumTube](https://github.com/shy1132/VacuumTube): get VacuumTube for Windows, Linux and current Macs there.
+> This is a fork. The original is [shy1132/VacuumTube](https://github.com/shy1132/VacuumTube): get the normal VacuumTube for Windows, Linux and Mac there.
 
-## In this fork: VacuumTube for old Macs
+## In this fork: VacuumTube on the Mac's own WebKit
 
-**[Download the app for OS X 10.9 to 10.11](https://github.com/SlightlySuperior94/VacuumTube/releases)**, or read [how it works and how to build it](webkit/README.md).
+The normal VacuumTube brings its own browser, Electron. These two apps use the WebKit that the Mac already has, and load the same VacuumTube features into it.
 
-The normal VacuumTube is built on Electron, which doesn't run on these systems. This version uses the Mac's own WebKit instead, and loads the same VacuumTube features into it.
+| Your Mac | Download | How it works |
+| --- | --- | --- |
+| OS X 10.9 to 10.11, where Electron no longer runs | [for old Macs](https://github.com/SlightlySuperior94/VacuumTube/releases/tag/webkit-2.1.3-1) | [webkit](webkit/README.md) |
+| macOS 26 Tahoe or 15 Sequoia | [for current Macs](https://github.com/SlightlySuperior94/VacuumTube/releases/tag/webkit-macos-2.1.3-1) | [webkit/macos](webkit/macos/README.md) |
 
-![VacuumTube on WebKit](webkit/screenshot.png)
+![VacuumTube on WebKit, macOS 26](webkit/macos/screenshot.png)
+
+The one for current Macs is new. It has been tried on Intel Macs in a data centre, but not on a laptop yet, and not with a real YouTube video.
+
+### On an old Mac
 
 | System | What you need first |
 | --- | --- |
@@ -19,11 +26,11 @@ Move VacuumTube to Applications, right-click it and choose Open. Settings are un
 
 | Branch | What it holds |
 | --- | --- |
-| [`webkit-app`](https://github.com/SlightlySuperior94/VacuumTube/tree/webkit-app) | the version for old Macs |
+| [`webkit-app`](https://github.com/SlightlySuperior94/VacuumTube/tree/webkit-app) | both WebKit apps |
 | [`fix/search-first-letter`](https://github.com/SlightlySuperior94/VacuumTube/tree/fix/search-first-letter) | the first letter typed into search no longer gets lost after a click |
 | [`fix/idle-timers`](https://github.com/SlightlySuperior94/VacuumTube/tree/fix/idle-timers) | less work for the processor while no controller is connected |
 
-This branch, `old-macs`, holds all three. All of it was written with the help of Claude (an AI). Problems with this version belong in [this fork's issues](https://github.com/SlightlySuperior94/VacuumTube/issues), not with the maker of VacuumTube.
+This branch, `old-macs`, holds all three. All of it was written with the help of Claude (an AI). Problems with these apps belong in [this fork's issues](https://github.com/SlightlySuperior94/VacuumTube/issues), not with the maker of VacuumTube.
 
 ---
 
