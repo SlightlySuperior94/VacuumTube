@@ -1,3 +1,34 @@
+> [!NOTE]
+> This is a fork. The original is [shy1132/VacuumTube](https://github.com/shy1132/VacuumTube): get VacuumTube for Windows, Linux and current Macs there.
+
+## In this fork: VacuumTube for old Macs
+
+**[Download the app for OS X 10.9 to 10.11](https://github.com/SlightlySuperior94/VacuumTube/releases)**, or read [how it works and how to build it](webkit/README.md).
+
+The normal VacuumTube is built on Electron, which doesn't run on these systems. This version uses the Mac's own WebKit instead, and loads the same VacuumTube features into it.
+
+![VacuumTube on WebKit](webkit/screenshot.png)
+
+| System | What you need first |
+| --- | --- |
+| 10.9 Mavericks | [Aqua WebKit](https://github.com/Wowfunhappy/WebKit/releases) by Wowfunhappy |
+| 10.10 Yosemite | Safari 10.1.2, from Software Update |
+| 10.11 El Capitan | Safari 11.1.2, from Software Update |
+
+Move VacuumTube to Applications, right-click it and choose Open. Settings are under Ctrl+O. If something is missing, the app says what.
+
+| Branch | What it holds |
+| --- | --- |
+| [`webkit-app`](https://github.com/SlightlySuperior94/VacuumTube/tree/webkit-app) | the version for old Macs |
+| [`fix/search-first-letter`](https://github.com/SlightlySuperior94/VacuumTube/tree/fix/search-first-letter) | the first letter typed into search no longer gets lost after a click |
+| [`fix/idle-timers`](https://github.com/SlightlySuperior94/VacuumTube/tree/fix/idle-timers) | less work for the processor while no controller is connected |
+
+This branch, `old-macs`, holds all three. All of it was written with the help of Claude (an AI). Problems with this version belong in [this fork's issues](https://github.com/SlightlySuperior94/VacuumTube/issues), not with the maker of VacuumTube.
+
+---
+
+The original README follows.
+
 # VacuumTube
 <p>
     <a href="https://github.com/shy1132/VacuumTube/stargazers">
