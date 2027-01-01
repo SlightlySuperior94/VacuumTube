@@ -3,26 +3,28 @@
 
 ## In this fork: VacuumTube on the Mac's own WebKit
 
-The normal VacuumTube brings its own browser, Electron. These two apps use the WebKit that the Mac already has, and load the same VacuumTube features into it.
+The normal VacuumTube brings its own browser, Electron. These apps use the WebKit that the Mac already has, and load the same VacuumTube features into it. Where that WebKit is too old for YouTube, on 10.4 to 10.8, the app brings an engine that still runs there.
 
 | Your Mac | Download | How it works |
 | --- | --- | --- |
-| OS X 10.9 to 10.11, where Electron no longer runs | [for old Macs](https://github.com/SlightlySuperior94/VacuumTube/releases/tag/webkit-2.1.3-1) | [webkit](webkit/README.md) |
-| macOS 26 Tahoe or 15 Sequoia | [for current Macs](https://github.com/SlightlySuperior94/VacuumTube/releases) | [webkit/macos](webkit/macos/README.md) |
+| Mac OS X 10.4 Tiger to 10.15 Catalina, Intel | [for old Macs](https://github.com/SlightlySuperior94/VacuumTube/releases/tag/old-macs-2.1.3.23) | [webkit](webkit/README.md) for 10.9 and later |
+| macOS 26 Tahoe or 15 Sequoia | [for current Macs](https://github.com/SlightlySuperior94/VacuumTube/releases/tag/webkit-macos-2.1.3-1) | [webkit/macos](webkit/macos/README.md) |
 
 ![VacuumTube on WebKit, macOS 26](webkit/macos/screenshot.png)
 
-The one for current Macs is new. It has been tried on Intel Macs in a data centre, but not on a laptop yet, and not with a real YouTube video.
+Both are new and marked as pre-releases. They have been tried on Intel Macs in a data centre and on virtual Macs, but not on a laptop yet, and not with a real YouTube video. An older version has played videos on a 2007 laptop with 10.9, 10.10 and 10.11.
 
 ### On an old Mac
 
 | System | What you need first |
 | --- | --- |
+| 10.4 to 10.8 | nothing. The web engine inside is from [PowerFox Classic](https://github.com/Jazzzny/powerfox-classic) by Jazzzny (MPL 2.0), changed by us. 10.6 to 10.8 need a 64-bit processor |
 | 10.9 Mavericks | [Aqua WebKit](https://github.com/Wowfunhappy/WebKit/releases) by Wowfunhappy |
 | 10.10 Yosemite | Safari 10.1.2, from Software Update |
 | 10.11 El Capitan | Safari 11.1.2, from Software Update |
+| 10.12 to 10.15 | the newest Safari from Software Update |
 
-Move VacuumTube to Applications, right-click it and choose Open. Settings are under Ctrl+O. If something is missing, the app says what.
+Move VacuumTube to Applications, right-click it and choose Open. Settings are under Ctrl+O. On 10.9, an empty or broken page means that Aqua WebKit is missing.
 
 | Branch | What it holds |
 | --- | --- |
