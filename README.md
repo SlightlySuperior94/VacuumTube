@@ -12,7 +12,9 @@ The normal VacuumTube brings its own browser, Electron. These apps use the WebKi
 
 ![VacuumTube on WebKit, macOS 26](webkit/macos/screenshot.png)
 
-Both are new and marked as pre-releases. They have been tried on Intel Macs in a data centre and on virtual Macs, but not on a laptop yet, and not with a real YouTube video. An older version has played videos on a 2007 laptop with 10.9, 10.10 and 10.11.
+The one for old Macs has played real YouTube videos on two old laptops, an Acer Aspire 5920G and an 8730G set up as Macs, with several of these systems. It was mostly stable on 10.8 to 10.11. That was with versions before the newest one, which has so far only run on virtual Macs.
+
+The one for current Macs has been tried on Intel Macs in a data centre, but not on a laptop yet, and not with a real YouTube video. Both are marked as pre-releases.
 
 ### On an old Mac
 
